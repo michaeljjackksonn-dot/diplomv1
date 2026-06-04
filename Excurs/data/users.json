@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Администратор",
+    "email": "admin@excursions.ru",
+    "password": "scrypt:32768:8:1$3Gg6hCJLXi4sFnnp$d4ad52cdfdbf73cd1ce5127232e7f3b8bea49cc3587c76b4efd4c7dfd2ac041bcaa91f602e9d7a4752156f3111cce146de9a5e352db5f256820d01bc2a56bdc8",
+    "role": "admin",
+    "phone": "+7 (999) 000-00-00",
+    "created_at": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "name": "майкл джексон",
+    "email": "romantatarko001@gmail.com",
+    "phone": "+79614621484",
+    "password": "scrypt:32768:8:1$rKqzWTIVbc4uAglu$7b43976cb8f71204c8b028003531bbe29f044e0f9091703a1f4a561d1e5a6bffcfe2399327b5db05af40c15bc12cd903fc117d40530142a02ff6e2bd6b7e81b6",
+    "role": "user",
+    "created_at": "2026-03-04"
+  }
+]
